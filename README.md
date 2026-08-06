@@ -40,12 +40,19 @@ Open source contributions to a stop-motion animation tool. Fixed a critical vide
 export failure and built a multi-frame batch selection system, validated across
 Linux, Windows, and macOS.
 
+**[MLH Portfolio](https://github.com/chloe-ek/MLH_Portfolio)** · `Docker` `nginx` `Flask` `Python`
+Flask app on a self-managed VPS, containerized with Docker Compose behind nginx with
+Let's Encrypt TLS. IP-based rate limiting on write endpoints, a live system health API
+exposing CPU, memory, disk, and DB connectivity, and pytest coverage. Built on the Meta
+Production Engineering track.
+→ [mlh-chloe.duckdns.org](https://mlh-chloe.duckdns.org)
+
 ---
 
 ## 📂 All Projects
 
-**Cloud & Backend**
-[TadPool](https://github.com/chloe-ek/Tadpool-my-part) · [Brats & Bavaria](https://github.com/chloe-ek/Brats-bavaria)
+**Cloud & Infra**
+[MLH Portfolio](https://github.com/chloe-ek/MLH_Portfolio) · [TadPool](https://github.com/chloe-ek/Tadpool-my-part)
 
 **Full-Stack**
 [Brats & Bavaria](https://github.com/chloe-ek/Brats-bavaria) · [PrepTalk AI](https://github.com/chloe-ek/PrepTalk_ai)
