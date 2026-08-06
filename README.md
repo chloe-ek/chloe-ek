@@ -2,15 +2,61 @@
 
 ☁️ **Cloud & Production Engineering** · 💻 **Full-Stack Development**
 
-Production Engineering Fellow at Meta through the MLH Fellowship, working on
-site reliability, infrastructure, Linux systems, and large-scale engineering
-practices. BCIT Computer Systems Technology graduate specializing in database
-systems. For over a year I've been building and operating a ticketing platform
-for a real client: Next.js and TypeScript on the front, PostgreSQL schema
-design and Stripe payment automation on the back.
+Production Engineering Fellow at Meta through the MLH Fellowship, working on site
+reliability, infrastructure, Linux systems, and large-scale engineering practices.
+BCIT Computer Systems Technology graduate specializing in database systems.
 
-🎯 **Looking for** junior developer and cloud engineering roles in Canada where
-I can build reliable, scalable systems and keep growing on the infrastructure side.
+Most of what I build ends up in front of real users: a ticketing platform that has
+been taking live payments for a client for over a year, and a parking app published
+on Google Play.
+
+🎯 **Looking for** junior developer and cloud engineering roles in Canada where I can
+build reliable, scalable systems and keep growing on the infrastructure side.
+
+---
+## 🚀 Flagships
+
+**[Brats & Bavaria](https://github.com/chloe-ek/Brats-bavaria)** · `Next.js` `Supabase` `Stripe`
+Ticketing platform built and operated for a real client, live in production for over
+a year. Stripe payment automation with webhook handling, PostgreSQL schema design,
+admin dashboard, and transactional email. 46 tests across 10 suites covering API
+routes, form validation, and the payment webhook.
+→ [bratsandbavaria.com](https://bratsandbavaria.com)
+
+**[FreePark](https://github.com/chloe-ek/FreePark)** · `React Native` `Expo` `Supabase`
+Vancouver street parking finder, published on Google Play. Live meter status across
+4 parking layers, automatic rush-hour and BC statutory holiday rules, crowd-sourced
+availability reports, and a CI pipeline running on every push.
+→ [Google Play]([?] 링크)
+
+**[PrepTalk AI](https://github.com/chloe-ek/PrepTalk_ai)** · `Next.js` `Firebase` `Gemini`
+AI mock interview platform with real-time voice conversation. Generates role-specific
+questions and scores answers across 5 feedback categories using Gemini and GPT-4,
+with Vapi and 11Labs handling speech.
+→ [prep-talk-ai-three.vercel.app](https://prep-talk-ai-three.vercel.app/)
+
+**[Boats Animator](https://github.com/chloe-ek/boats-animator)** · `Electron` `React` `Redux`
+Open source contributions to a stop-motion animation tool. Fixed a critical video
+export failure and built a multi-frame batch selection system, validated across
+Linux, Windows, and macOS.
+
+---
+
+## 📂 All Projects
+
+**Cloud & Backend**
+[TadPool](https://github.com/chloe-ek/Tadpool-my-part) · [Brats & Bavaria](https://github.com/chloe-ek/Brats-bavaria)
+
+**Full-Stack**
+[Brats & Bavaria](https://github.com/chloe-ek/Brats-bavaria) · [PrepTalk AI](https://github.com/chloe-ek/PrepTalk_ai)
+
+**Mobile**
+[FreePark](https://github.com/chloe-ek/FreePark) · [TadPool](https://github.com/chloe-ek/Tadpool-my-part)
+
+**Open Source**
+[Boats Animator](https://github.com/chloe-ek/boats-animator)
+
+---
 
 #### 🏆 Certifications
 ![AWS SAA](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
@@ -43,3 +89,4 @@ I can build reliable, scalable systems and keep growing on the infrastructure si
 #### 🔗 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/chloe-kwon08)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:chloe.kwon08@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=flat&logo=googlechrome&logoColor=white)](https://chloe-ek.github.io/Portfolio)
