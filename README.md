@@ -27,7 +27,7 @@ routes, form validation, and the payment webhook.
 Vancouver street parking finder, published on Google Play. Live meter status across
 4 parking layers, automatic rush-hour and BC statutory holiday rules, crowd-sourced
 availability reports, and a CI pipeline running on every push.
-→ [Google Play]([?] 링크)
+→ [Google Play](https://play.google.com/store/apps/details?id=com.chloekwon.FreePark&hl=en)
 
 **[PrepTalk AI](https://github.com/chloe-ek/PrepTalk_ai)** · `Next.js` `Firebase` `Gemini`
 AI mock interview platform with real-time voice conversation. Generates role-specific
