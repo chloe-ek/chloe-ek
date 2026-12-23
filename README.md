@@ -63,6 +63,10 @@ Vancouver street parking finder with live meter status and crowd-sourced reports
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
+#### 📈 GitHub Activity
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=chloe-ek&theme=dark&hide_border=true)](https://git.io/streak-stats)
+
 #### 🔗 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/chloe-kwon08)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:chloe.kwon08@gmail.com)
