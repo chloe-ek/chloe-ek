@@ -3,6 +3,7 @@
 ☁️ **Cloud & Production Engineering** · 💻 **Full-Stack Development**
 
 IT Developer Associate at Centrum Concierge & Security.
+
 Previously a Production Engineering Fellow (Meta x MLH), focused on site reliability,
 infrastructure, and Linux systems.
 BCIT Computer Systems Technology graduate specializing in database systems.
